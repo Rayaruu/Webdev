@@ -1,0 +1,17 @@
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+button {
+    font-family: Georgia, 'Times New Roman', Times, serif, sans-serif;
+    font-size: 1.5rem;
+    padding: 1rem 2rem;
+    background-color: #e458a8; /* Green background */
+    color: white;              /* White text */
+    border: none;              /* Removes border */
+    border-radius: 5px;        /* Rounded corners */
+    cursor: pointer;           /* Pointer cursor on hover */
+}
